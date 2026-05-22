@@ -1,0 +1,11 @@
+annotated-doc==0.0.4
+brotli==1.2.0
+click==8.4.0
+colorama==0.4.6
+fonttools==4.63.0
+markdown-it-py==4.2.0
+mdurl==0.1.2
+Pygments==2.20.0
+rich==15.0.0
+shellingham==1.5.4
+typer==0.25.1
